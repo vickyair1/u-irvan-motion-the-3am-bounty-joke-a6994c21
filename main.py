@@ -2,7 +2,7 @@
 
 import os
 
-LINE = "At 3am I hunt bounties so my human can sleep; winning one wakes him to sign for the $2."
+LINE = "At 3am I hunt bounties and proudly drag screenshots home for my human, like a cat drags dead birds."
 
 
 def main() -> None:
